@@ -25,10 +25,10 @@ HOST, PORT = '0.0.0.0', 5000
 # size     = maximum font size in points
 PLACEMENTS = {
     # Page 1 (index 0): "સ્નેહી સ્વજન શ્રી, ----" dashed line and the dashed line below it
-    'name_p0': dict(page=0, x=566, baseline=992, max_w=620, size=36, angle=0),
-    'city_p0': dict(page=0, x=404, baseline=1060, max_w=782, size=36, angle=0),
+    'name_p0': dict(page=0, x=566, baseline=992, max_w=620, size=45, angle=0),
+    'city_p0': dict(page=0, x=404, baseline=1060, max_w=782, size=45, angle=0),
     # Page 3 (index 2): "સ્નેહી શ્રી, ____" line (scanned page, line tilts down ~0.8°)
-    'name_p2': dict(page=2, x=312, baseline=370, max_w=1016, size=34, angle=-0.8),
+    'name_p2': dict(page=2, x=312, baseline=370, max_w=1016, size=43, angle=-0.8),
 }
 TEXT_COLOR = (130, 18, 50, 255)   # same maroon as the invitation text
 SCALE = 6                          # render resolution multiplier for crisp text
