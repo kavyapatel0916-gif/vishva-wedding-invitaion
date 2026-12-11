@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Patrika vishva Invitation</title>
+  <title>Patrika Vishva Invitation</title>
   <style>
     @font-face {
       font-family: 'NotoSerifGujarati';
@@ -70,13 +70,13 @@
     </form>
     <div class="status" id="status"></div>
     <div class="viewer">
-      <iframe id="pdfViewer" title="Patrika Pujan invitation preview" src="./assets/Patrika_Pujan_Original.pdf#page=1"></iframe>
+      <iframe id="pdfViewer" title="Patrika Vishva invitation preview" src="./assets/Patrika_Vishva_Original.pdf#page=1"></iframe>
     </div>
     <div class="hint">Line 1: Guest name &nbsp;|&nbsp; Line 2: City / Village &nbsp;—&nbsp; All other text, dates, artwork and pages stay unchanged.</div>
   </section>
 </div>
 <script>
-const PDF_URL = './assets/Patrika_Pujan_Original.pdf';
+const PDF_URL = './assets/Patrika_Vishva_Original.pdf';
 // PDF points on each page, measured from the top-left.
 // baseline = y of the text baseline, just above the printed blank line.
 const PLACEMENTS = {
@@ -240,7 +240,7 @@ document.getElementById('form').addEventListener('submit', async (e) => {
     const safe = name.replace(/[^A-Za-z0-9_\-]+/g, '_').replace(/^_+|_+$/g, '') || 'Guest';
     const a = document.createElement('a');
     a.href = url;
-    a.download = `Patrika_Pujan_${safe}.pdf`;
+    a.download = `Patrika_Vishva_${safe}.pdf`;
     document.body.appendChild(a);
     a.click();
     a.remove();
